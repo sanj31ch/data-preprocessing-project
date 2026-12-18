@@ -1,0 +1,49 @@
+{
+  "raw_shape": [
+    6433,
+    14
+  ],
+  "raw_missing": {
+    "pickup": 0,
+    "dropoff": 0,
+    "passengers": 0,
+    "distance": 0,
+    "fare": 0,
+    "tip": 0,
+    "tolls": 0,
+    "total": 0,
+    "color": 0,
+    "payment": 44,
+    "pickup_zone": 26,
+    "dropoff_zone": 45,
+    "pickup_borough": 26,
+    "dropoff_borough": 45
+  },
+  "duplicates_removed": 0,
+  "bad_datetimes_dropped": 0,
+  "invalid_rows_removed": 146,
+  "outliers": {
+    "distance": {
+      "lower": -0.35,
+      "upper": 12.17,
+      "flagged": 265
+    },
+    "fare": {
+      "lower": 1.41,
+      "upper": 48.85,
+      "flagged": 187
+    },
+    "duration_min": {
+      "lower": 0.83,
+      "upper": 79.92,
+      "flagged": 32
+    }
+  },
+  "impossible_speed_removed": 7,
+  "trips_over_3h_removed": 0,
+  "clean_shape": [
+    6280,
+    38
+  ],
+  "clean_missing_total": 0
+}
